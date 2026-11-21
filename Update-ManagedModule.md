@@ -21,7 +21,15 @@ By default the new version is installed into the same scope as the newest
 version you already have.
 Installing for AllUsers requires an elevated session.
 
-Uses Microsoft.PowerShell.PSResourceGet when available, otherwise PowerShellGet.
+Each module is updated with the package manager that installed it (PowerShellGet or
+Microsoft.PowerShell.PSResourceGet), when that is available, so the module is still
+recognised by that package manager's own commands, such as Update-Module or
+Update-PSResource.
+Modules with no install record are updated with PSResourceGet when
+available, otherwise PowerShellGet.
+You're warned when a module has to be updated with the
+other package manager: when the one that installed it isn't available, or for a
+prerelease when that is PowerShellGet 1.x, which can't install prereleases.
 
 Dependencies:
   - The package manager installs any dependencies the new version needs.
