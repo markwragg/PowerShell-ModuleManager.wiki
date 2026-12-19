@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/markwragg/PowerShell-ModuleManager/main/modulemanager-logo.png" align="right" width="100">
-
 # ModuleManager
+
+<img src="https://raw.githubusercontent.com/markwragg/PowerShell-ModuleManager/main/modulemanager-logo.png" align="right" width="100">
 
 ModuleManager is a PowerShell module for understanding and managing your other PowerShell modules. Use it to:
 
